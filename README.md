@@ -148,8 +148,6 @@ The application generates the following information:
 
 ## 👨‍💻 Author
 
-**Your Name**
-
 AI Resume Analyzer – Sumant Rai 
 
 ## 📄 License
