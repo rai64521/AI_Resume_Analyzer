@@ -150,7 +150,7 @@ The application generates the following information:
 
 **Your Name**
 
-AI Career Copilot – AI Resume Analyzer
+AI Resume Analyzer – Sumant Rai 
 
 ## 📄 License
 
